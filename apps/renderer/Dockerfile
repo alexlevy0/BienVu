@@ -1,4 +1,4 @@
-FROM node:24.22.1-bookworm-slim@sha256:55fb5f5a527ea2c5c4a95f963e48ef90aa38c7b346054fdc8ee9957a2b55d205
+FROM node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c
 # Chrome/FFmpeg versions are recorded from the built image in evidence.
 RUN apt-get update && apt-get install -y --no-install-recommends \
   ca-certificates ffmpeg fonts-dejavu-core libnss3 libdbus-1-3 libatk1.0-0 \
