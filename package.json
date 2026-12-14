@@ -66,11 +66,11 @@
     "@types/node": "24.10.1",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.2.3",
-    "miniflare": "5.20260926.0-alpha",
+    "miniflare": "5.20261208.1",
     "playwright-core": "1.62.1",
     "sharp": "0.35.5",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
-    "wrangler": "4.148.0"
+    "wrangler": "4.173.1"
   }
 }
