@@ -61,15 +61,15 @@
     "probe:partners:ui": "node scripts/probe-partners-ui.mjs"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.2",
-    "@posthog/cli": "0.18.10",
+    "@biomejs/biome": "2.6.11",
+    "@posthog/cli": "0.20.3",
     "@types/node": "24.10.1",
-    "@types/react": "19.3.0",
-    "@types/react-dom": "19.2.3",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
     "miniflare": "5.20260926.0-alpha",
-    "playwright-core": "1.62.1",
-    "sharp": "0.35.5",
-    "tsx": "4.23.15",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6",
+    "tsx": "4.23.16",
     "typescript": "5.9.3",
     "wrangler": "4.148.0"
   }
